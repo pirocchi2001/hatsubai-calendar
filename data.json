@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 22:30",
+ "updated": "2026-12-11 19:41",
  "notes": [
   "◎=公式カレンダー/公式サイトで確認、○=報道・まとめサイトで確認、△=予想・非公式・日程未確定(必ず公式で要確認)。",
   "バンダイ分(玩具・ガシャポン・カード・食玩・雑貨)は公式発売カレンダーを毎回自動取得。他社分は手動調査のため抜けがあります。",
@@ -16,21 +16,6 @@
   "【手動調査 2026-12-10】一番くじ3件(トイ・ストーリー/ブルーアーカイブvol.4/ポケモン30周年vol.2再販)の日程・価格を複数メディアで確認し確定(△→○/◎)。サンリオ リトルツインスターズ「星のお花畑デザインシリーズ」(12/10発売)、トミカ企業コラボ特注品「かに道楽カローラバン」(12月発売・4,950円)を追加。クーリア くまモンシールの予約終了・発送時期をnoteに補記。ゲーム筐体(フレンダ次弾/日輪BS4弾/ガンバレジェンズ6弾)・TCG各社新弾・サンエックス月のみ記載分は今回も公式未発表で確認できず(△のまま)。konami.com/onepiece-cardgame.com/pokemon-card.com/corp.marv.jp/ganbalegends.com/aipri.jp/sanrio.co.jp/san-x.co.jp/qlia.store/bonbon-navi.com/takaratomy.co.jpはこのセッションのネットワークから直接アクセス不可のため、WebSearch経由の間接情報での確認。"
  ],
  "rows": [
-  {
-   "id": "m-616d4fece5",
-   "date": "2026-12-10",
-   "period": "",
-   "ym": "2026-12",
-   "maker": "ゲーム各社",
-   "cat": "ゲーム",
-   "brand": "",
-   "name": "レイトン教授と蒸気の新世界 (Switch)",
-   "price": "7,920円",
-   "conf": "○",
-   "note": "ファミ通の発売日一覧より。税抜7,200円から換算",
-   "src": "https://www.famitsu.com/schedule/switch/202612",
-   "limit": ""
-  },
   {
    "id": "m-f128209d8a",
    "date": "2026-12-17",
@@ -617,6 +602,21 @@
    "limit": ""
   },
   {
+   "id": "m-a7e7099649",
+   "date": "",
+   "period": "未定",
+   "ym": "2026-12",
+   "maker": "タカラトミー",
+   "cat": "ミニカー",
+   "brand": "トミカ",
+   "name": "トミカリミテッド ヴィンテージNEO LV-N273c トヨタ カローラ バン DX(かに道楽)",
+   "price": "4,950円",
+   "conf": "○",
+   "note": "世界に1台だけ存在したかに道楽の営業車(屋根上にかにのオブジェ)を再現した企業コラボ特注品。トミカリミテッドヴィンテージと「かに道楽」の初コラボ。予約は7/9開始、発売日(月内)は未定",
+   "src": "https://response.jp/article/2026/06/26/413244.html",
+   "limit": ""
+  },
+  {
    "id": "b-45703c5c09",
    "date": "",
    "period": "上旬",
@@ -1077,6 +1077,21 @@
    "limit": "",
    "name": "ブックマークコレクション ニャッキ！",
    "price": "110円",
+   "conf": "◎",
+   "note": "",
+   "src": "https://www.bandai.co.jp/calendar/?select_year_month=202612"
+  },
+  {
+   "id": "b-933335a034",
+   "date": "2026-12-14",
+   "period": "",
+   "ym": "2026-12",
+   "maker": "バンダイ",
+   "cat": "雑貨",
+   "brand": "サンエックス",
+   "limit": "",
+   "name": "きゃらねいるおいる　リラックマ",
+   "price": "935円",
    "conf": "◎",
    "note": "",
    "src": "https://www.bandai.co.jp/calendar/?select_year_month=202612"
@@ -1817,21 +1832,6 @@
    "src": "https://www.bandai.co.jp/calendar/?select_year_month=202612"
   },
   {
-   "id": "b-99aebc9de5",
-   "date": "",
-   "period": "中旬",
-   "ym": "2026-12",
-   "maker": "バンダイ ガシャポン",
-   "cat": "カプセルトイ",
-   "brand": "",
-   "limit": "",
-   "name": "暗殺教室 殺せんせー 色んなおかおライトコレクション",
-   "price": "400円",
-   "conf": "◎",
-   "note": "",
-   "src": "https://www.bandai.co.jp/calendar/?select_year_month=202612"
-  },
-  {
    "id": "b-645a6378b1",
    "date": "",
    "period": "中旬",
@@ -1916,21 +1916,6 @@
    "brand": "",
    "limit": "",
    "name": "STAR WARS コレキャラ！めじるしアクセサリー",
-   "price": "400円",
-   "conf": "◎",
-   "note": "",
-   "src": "https://www.bandai.co.jp/calendar/?select_year_month=202612"
-  },
-  {
-   "id": "b-2669bf9a7c",
-   "date": "",
-   "period": "中旬",
-   "ym": "2026-12",
-   "maker": "バンダイ ガシャポン",
-   "cat": "カプセルトイ",
-   "brand": "",
-   "limit": "",
-   "name": "呪術廻戦 ねむらせ隊",
    "price": "400円",
    "conf": "◎",
    "note": "",
@@ -2127,21 +2112,6 @@
    "limit": "",
    "name": "【フラットガシャポン】モンチッチ デザインタオル",
    "price": "500円",
-   "conf": "◎",
-   "note": "",
-   "src": "https://www.bandai.co.jp/calendar/?select_year_month=202612"
-  },
-  {
-   "id": "b-62c29583fa",
-   "date": "",
-   "period": "中旬",
-   "ym": "2026-12",
-   "maker": "バンダイ ガシャポン",
-   "cat": "カプセルトイ",
-   "brand": "",
-   "limit": "",
-   "name": "森永乳業アイス めじるしアクセサリー",
-   "price": "300円",
    "conf": "◎",
    "note": "",
    "src": "https://www.bandai.co.jp/calendar/?select_year_month=202612"
@@ -3287,6 +3257,21 @@
    "src": "https://www.bandai.co.jp/calendar/?select_year_month=202612"
   },
   {
+   "id": "b-6bd025b773",
+   "date": "",
+   "period": "下旬",
+   "ym": "2026-12",
+   "maker": "バンダイ ガシャポン",
+   "cat": "カプセルトイ",
+   "brand": "K-POP",
+   "limit": "",
+   "name": "SKZOO ミニチュアパッケージチャーム",
+   "price": "400円",
+   "conf": "◎",
+   "note": "",
+   "src": "https://www.bandai.co.jp/calendar/?select_year_month=202612"
+  },
+  {
    "id": "b-04a8a89c43",
    "date": "",
    "period": "下旬",
@@ -3672,6 +3657,21 @@
    "limit": "",
    "name": "ジョジョの奇妙な冒険 JOJO球 カプセルヒーローズ05",
    "price": "500円",
+   "conf": "◎",
+   "note": "",
+   "src": "https://www.bandai.co.jp/calendar/?select_year_month=202612"
+  },
+  {
+   "id": "b-ae9f1c4d68",
+   "date": "",
+   "period": "下旬",
+   "ym": "2026-12",
+   "maker": "バンダイ ガシャポン",
+   "cat": "カプセルトイ",
+   "brand": "",
+   "limit": "",
+   "name": "暗殺教室 殺せんせー 色んなおかおライトコレクション",
+   "price": "400円",
    "conf": "◎",
    "note": "",
    "src": "https://www.bandai.co.jp/calendar/?select_year_month=202612"
@@ -4127,21 +4127,6 @@
    "src": "https://www.bandai.co.jp/calendar/?select_year_month=202612"
   },
   {
-   "id": "b-6bd025b773",
-   "date": "",
-   "period": "下旬",
-   "ym": "2026-12",
-   "maker": "バンダイ ガシャポン",
-   "cat": "カプセルトイ",
-   "brand": "K-POP",
-   "limit": "",
-   "name": "SKZOO ミニチュアパッケージチャーム",
-   "price": "400円",
-   "conf": "◎",
-   "note": "",
-   "src": "https://www.bandai.co.jp/calendar/?select_year_month=202612"
-  },
-  {
    "id": "b-e4bd4639b4",
    "date": "",
    "period": "未定",
@@ -4152,6 +4137,21 @@
    "limit": "",
    "name": "シャカシャカビーズチャーム RIIZE FANLIGHT ver.",
    "price": "500円",
+   "conf": "◎",
+   "note": "",
+   "src": "https://www.bandai.co.jp/calendar/?select_year_month=202612"
+  },
+  {
+   "id": "b-62a56a5537",
+   "date": "",
+   "period": "未定",
+   "ym": "2026-12",
+   "maker": "バンダイ ガシャポン",
+   "cat": "カプセルトイ",
+   "brand": "",
+   "limit": "",
+   "name": "呪術廻戦 ねむらせ隊",
+   "price": "400円",
    "conf": "◎",
    "note": "",
    "src": "https://www.bandai.co.jp/calendar/?select_year_month=202612"
@@ -4892,6 +4892,21 @@
    "src": "https://www.bandai.co.jp/calendar/?select_year_month=202701"
   },
   {
+   "id": "b-37b1f5ceed",
+   "date": "",
+   "period": "未定",
+   "ym": "2027-01",
+   "maker": "バンダイ ガシャポン",
+   "cat": "カプセルトイ",
+   "brand": "",
+   "limit": "",
+   "name": "黒子のバスケ ねむらせ隊",
+   "price": "400円",
+   "conf": "◎",
+   "note": "",
+   "src": "https://www.bandai.co.jp/calendar/?select_year_month=202701"
+  },
+  {
    "id": "b-e638ba7cf4",
    "date": "",
    "period": "未定",
@@ -4902,6 +4917,21 @@
    "limit": "",
    "name": "豆ガシャ本 「ジャンプSQ.コミックスコレクション」",
    "price": "500円",
+   "conf": "◎",
+   "note": "",
+   "src": "https://www.bandai.co.jp/calendar/?select_year_month=202701"
+  },
+  {
+   "id": "b-7bdf99d96f",
+   "date": "",
+   "period": "未定",
+   "ym": "2027-01",
+   "maker": "バンダイ ガシャポン",
+   "cat": "カプセルトイ",
+   "brand": "",
+   "limit": "",
+   "name": "森永乳業アイス めじるしアクセサリー",
+   "price": "300円",
    "conf": "◎",
    "note": "",
    "src": "https://www.bandai.co.jp/calendar/?select_year_month=202701"
@@ -4920,51 +4950,6 @@
    "conf": "◎",
    "note": "",
    "src": "https://www.bandai.co.jp/calendar/?select_year_month=202701"
-  },
-  {
-   "id": "b-37b1f5ceed",
-   "date": "",
-   "period": "未定",
-   "ym": "2027-01",
-   "maker": "バンダイ ガシャポン",
-   "cat": "カプセルトイ",
-   "brand": "",
-   "limit": "",
-   "name": "黒子のバスケ ねむらせ隊",
-   "price": "400円",
-   "conf": "◎",
-   "note": "",
-   "src": "https://www.bandai.co.jp/calendar/?select_year_month=202701"
-  },
-  {
-   "id": "m-a2d65af240",
-   "date": "2026-12-10",
-   "period": "",
-   "ym": "2026-12",
-   "maker": "サンリオ",
-   "cat": "ファンシー",
-   "brand": "サンリオ",
-   "name": "リトルツインスターズ「星のお花畑デザインシリーズ」(キキ&ララ バースデー記念・新キャラ「ふたごのハムスターさん」登場、全13アイテム)",
-   "price": "",
-   "conf": "○",
-   "note": "キキ&ララのバースデー(12/24)記念。サンリオ直営店・サンリオオンラインショップ等で発売(一部店舗・アウトレット・サンリオカフェ除く)。価格例:ぬいぐるみセット6,996円/マスコットホルダー各2,497円",
-   "src": "https://premium.gamepedia.jp/hobby/archives/307288",
-   "limit": ""
-  },
-  {
-   "id": "m-a7e7099649",
-   "date": "",
-   "period": "未定",
-   "ym": "2026-12",
-   "maker": "タカラトミー",
-   "cat": "ミニカー",
-   "brand": "トミカ",
-   "name": "トミカリミテッド ヴィンテージNEO LV-N273c トヨタ カローラ バン DX(かに道楽)",
-   "price": "4,950円",
-   "conf": "○",
-   "note": "世界に1台だけ存在したかに道楽の営業車(屋根上にかにのオブジェ)を再現した企業コラボ特注品。トミカリミテッドヴィンテージと「かに道楽」の初コラボ。予約は7/9開始、発売日(月内)は未定",
-   "src": "https://response.jp/article/2026/06/26/413244.html",
-   "limit": ""
   }
  ]
 }
